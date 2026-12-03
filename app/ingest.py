@@ -18,7 +18,7 @@ def load_pages(data_dir: Path = DATA_DIR) -> list[dict]:
     return pages
 
 
-def chunk_pages(pages: list[dict], size: int = 800, overlap: int = 120) -> list[dict]:
+def chunk_pages(pages: list[dict], size: int = 500, overlap: int = 100) -> list[dict]:
     """Overlap rakhte hain taaki boundary pe context na kate."""
     splitter = RecursiveCharacterTextSplitter(chunk_size=size, chunk_overlap=overlap)
     return [
