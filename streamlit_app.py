@@ -15,8 +15,12 @@ q = st.text_input(
 )
 
 if q.strip():
-    with st.spinner("Searching the document..."):
-        result = answer(q.strip())
+    try:
+        with st.spinner("Searching the document..."):
+            result = answer(q.strip())
+    except Exception:
+        st.error("The language model is busy right now. Please try again in a few seconds.")
+        st.stop()
     st.subheader("Answer")
     st.write(result["answer"])
     if "could not find" not in result["answer"].lower():
