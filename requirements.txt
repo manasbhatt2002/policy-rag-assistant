@@ -7,4 +7,4 @@ rank-bm25
 snowballstemmer
 google-genai
 python-dotenv
-'@ | Set-Content -Encoding ascii requirements.txt
+'@ | Set-Content -Encoding ascii requirements.txtstreamlit

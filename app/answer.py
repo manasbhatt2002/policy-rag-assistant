@@ -32,7 +32,7 @@ def answer(question, k=8):
         config=types.GenerateContentConfig(system_instruction=SYSTEM, temperature=0),
     )
     pages = sorted({c["page"] for c in chunks})
-    return {"answer": resp.text, "pages_retrieved": pages}
+    return {"answer": resp.text, "pages_retrieved": pages, "sources": chunks}
 
 
 if __name__ == "__main__":
