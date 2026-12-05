@@ -81,3 +81,13 @@ python -m app.evaluate --llm               # evaluation
 - [ ] FastAPI endpoint
 - [ ] Cross-encoder reranker
 - [ ] Public deployment
+
+## Demo
+
+Answer with page citations:
+
+![Answer with citations](docs/demo-answer.png)
+
+Question the document does not cover:
+
+![Refusal](docs/demo-refusal.png)
