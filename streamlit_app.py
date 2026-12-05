@@ -18,7 +18,7 @@ if q.strip():
     try:
         with st.spinner("Searching the document..."):
             result = answer(q.strip())
-    except Exception:
+    except Exception as e:
         st.error("The language model is busy right now. Please try again in a few seconds.")
         st.stop()
     st.subheader("Answer")
@@ -28,3 +28,5 @@ if q.strip():
         for c in result["sources"]:
             with st.expander(f"Page {c['page']}"):
                 st.write(c["text"])
+
+
